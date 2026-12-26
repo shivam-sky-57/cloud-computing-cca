@@ -1,0 +1,14 @@
+# Build artifacts
+build/
+*.exe
+*.o
+*.obj
+weather_sim
+
+# Python
+__pycache__/
+*.pyc
+
+# Generated outputs
+results.csv
+*.png
